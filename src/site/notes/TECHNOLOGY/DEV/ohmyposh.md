@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/technology/dev/ohmyposh/","tags":["Projects","code"],"noteIcon":"","created":"2024-04-28 11:32:43 am","updated":"2024-04-28T11:32:50"}
+{"dg-publish":true,"permalink":"/technology/dev/ohmyposh/","tags":["Projects","code"],"noteIcon":"","created":"2026-07-10T11:13:00.626-04:00","updated":"2024-09-08T11:40:39.832-04:00","dg-note-properties":{"tags":["Projects","code"],"date_created":"2024-04-28 11:32:43 am","date_modified":"2024-04-28T11:32:50","date_completed":"2024-04-29T18:20:00"}}
 ---
 
 [[TECHNOLOGY/DEV/RaspberryPI Setup\|RaspberryPI Setup]]

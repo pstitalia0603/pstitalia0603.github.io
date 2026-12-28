@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/data/errors-in-pq/","tags":["Data","Power_query"],"noteIcon":"","created":"2024-04-10T11:00:00","updated":"2024-04-10T15:56:00"}
+{"dg-publish":true,"permalink":"/data/errors-in-pq/","tags":["Data","Power_query"],"noteIcon":"","created":"2026-07-10T11:12:55.961-04:00","updated":"2024-07-21T15:17:32.128-04:00","dg-note-properties":{"date_created":"2024-04-10T11:00:00","date_modified":"2024-04-10T15:56:00","tags":["Data","Power_query"],"date_completed":"2024-04-10T18:29:00"}}
 ---
 
 [[DATA/BI and PQ DATA TIPS AND TRICKS\|BI and PQ DATA TIPS AND TRICKS]]

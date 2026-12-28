@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/personal/interests/la-divina-commedia/","tags":["Interests"],"noteIcon":"","created":"2024-04-11 9:26:26 am","updated":"2024-04-13 11:50:56 am"}
+{"dg-publish":true,"permalink":"/personal/interests/la-divina-commedia/","tags":["Interests"],"noteIcon":"","created":"2026-07-10T11:14:05.482-04:00","updated":"2025-11-20T16:14:10.281-05:00","dg-note-properties":{"date_modified":"2024-04-13 11:50:56 am","tags":["Interests"],"date_created":"2024-04-11 9:26:26 am","date_completed":"2024-03-24T16:28:00"}}
 ---
 
 https://www.reddit.com/r/books/comments/pocnyf/the_best_online_resources_for_reading_dantes/
@@ -23,7 +23,10 @@ EPUB: [La Divina Commedia](https://standardebooks.org/ebooks/dante-alighieri/the
 
 - [x] [Dante PBS](https://www.pbs.org/show/dante-inferno-to-paradise/)📅 2024-04-13 ✅ 2024-04-13
 
-Inferno ![](https://www.dailyinfographic.com/wp-content/uploads/2017/05/dante-2.jpg)
+Inferno 
+
+
+https://www.pbs.org/video/part-one-the-inferno-kcpy3d/
 
 Purgatorio
 ![](https://c1.staticflickr.com/3/2693/4044225229_64e1664fbd_b.jpg)

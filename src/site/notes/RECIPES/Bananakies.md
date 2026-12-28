@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/recipes/bananakies/","tags":["Recipes"],"noteIcon":"","created":"2024-03-01T17:15:00","updated":"2024-03-01 17:15"}
+{"dg-publish":true,"permalink":"/recipes/bananakies/","tags":["Recipes"],"noteIcon":"","created":"2026-07-10T11:16:29.137-04:00","updated":"2025-11-20T16:14:10.522-05:00","dg-note-properties":{"tags":["Recipes"],"date_created":"2024-03-01T17:15:00","date_modified":"2024-03-01 17:15"}}
 ---
 
 - [x] bananakies 🛫 2024-12-20 ✅ 2024-12-20

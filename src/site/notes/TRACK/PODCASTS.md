@@ -1,8 +1,8 @@
 ---
-{"dg-publish":true,"permalink":"/track/podcasts/","tags":["Interests"],"noteIcon":"","created":"2024-04-02 14:27","updated":"2024-04-02 14:28"}
+{"dg-publish":true,"permalink":"/track/podcasts/","tags":["Interests"],"noteIcon":"","created":"2026-07-10T11:20:10.766-04:00","updated":"2024-07-21T15:17:36.140-04:00","dg-note-properties":{"tags":["Interests"],"date_created":"2024-04-02 14:27","date_modified":"2024-04-02 14:28"}}
 ---
 
-GO TO TODAY: [[NOTES/DAILY NOTES/2025/07-Jul/2025-07-31\|2025-07-31]]
+GO TO TODAY: [[LEAVE_CALENDAR/Leave_Requests/2026-12-28\|2026-12-28]]
 
 
 [[TRACK/INTERESTS\|INTERESTS]]
@@ -27,7 +27,7 @@ GO TO TODAY: [[NOTES/DAILY NOTES/2025/07-Jul/2025-07-31\|2025-07-31]]
 | [[ARCHIVE/2024/Can Dean Phillips Pull Off the Impossible Defeat Joe Biden\|Can Dean Phillips Pull Off the Impossible Defeat Joe Biden]]                                                         | 2024-01-12 | 4      | \-         |
 | [[ARCHIVE/2024/Democrats Have a Better Option Than Biden\|Democrats Have a Better Option Than Biden]]                                                                                           | 2024-02-21 | 3.75   | \-         |
 | [[ARCHIVE/2024/Do Not Buy A House\|Do Not Buy A House]]                                                                                                                                         | 2024-02-18 | 3.5    | \-         |
-| [[2025/Modern Wisdom 886 - Konstantin Kisin - A Plan To Save The Western World\|Modern Wisdom 886 - Konstantin Kisin - A Plan To Save The Western World]]                                       | \-         | \-     | \-         |
+| [[YEARS/2025/Modern Wisdom 886 - Konstantin Kisin - A Plan To Save The Western World\|Modern Wisdom 886 - Konstantin Kisin - A Plan To Save The Western World]]                                 | \-         | \-     | \-         |
 | [[ARCHIVE/2024/The Anti-Woke Expert\|The Anti-Woke Expert]]                                                                                                                                     | \-         | \-     | \-         |
 | [[ARCHIVE/2024/Matt Taibbi on the Global Censorship-Industrial Complex\|Matt Taibbi on the Global Censorship-Industrial Complex]]                                                               | \-         | \-     | \-         |
 | [[ARCHIVE/2024/1992-The year politics broke\|1992-The year politics broke]]                                                                                                                     | \-         | \-     | \-         |

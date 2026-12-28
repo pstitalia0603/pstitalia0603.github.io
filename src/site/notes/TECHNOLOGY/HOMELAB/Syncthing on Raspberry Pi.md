@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/technology/homelab/syncthing-on-raspberry-pi/","tags":["Obsidian","linux","syncthing"],"noteIcon":"","created":"2024-04-04T14:49:00","updated":"2025-03-25T18:49:00"}
+{"dg-publish":true,"permalink":"/technology/homelab/syncthing-on-raspberry-pi/","tags":["Obsidian","linux","syncthing"],"noteIcon":"","created":"2026-07-10T11:12:49.082-04:00","updated":"2026-03-08T11:07:34.195-04:00","dg-note-properties":{"tags":["Obsidian","linux","syncthing"],"date_created":"2024-04-04T14:49:00","date_modified":"2025-09-18T18:34:00","url":"https://pimylifeup.com/raspberry-pi-syncthing/","date_completed":"2024-04-04T14:55:00"}}
 ---
 
 [[TECHNOLOGY/HOMELAB/Syncthing linux\|Syncthing linux]]
@@ -16,6 +16,11 @@ syncthing stop from powershell
 taskkill /F /IM syncthing.exe
 ```
 
+```
+systemctl stop syncthing
+systemctl status syncthing
+systemctl start syncthing
+```
 
 # Synchronizing Files on your Raspberry Pi with Syncthing
 

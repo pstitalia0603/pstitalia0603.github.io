@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/learning/courses/media-literacy-for-kids/","tags":["Python","Learning","Courses"],"noteIcon":"","created":"2023-12-01T14:22:00","updated":"2024-04-03 07:58"}
+{"dg-publish":true,"permalink":"/learning/courses/media-literacy-for-kids/","tags":["Python","Learning","Courses"],"noteIcon":"","created":"2026-07-10T11:20:10.036-04:00","updated":"2025-02-05T17:26:02.412-05:00","dg-note-properties":{"tags":["Python","Learning","Courses"],"date_created":"2023-12-01T14:22:00","date_modified":"2024-04-03 07:58","track":"no"}}
 ---
 
 ## Python courses (for kids)

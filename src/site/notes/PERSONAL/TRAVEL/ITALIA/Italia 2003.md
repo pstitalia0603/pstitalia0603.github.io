@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/personal/travel/italia/italia-2003/","tags":["Paula","JOURNEY","Trips"],"noteIcon":"","created":"2024-08-04 12:51:00 pm","updated":"2024-08-04 12:51:29 pm"}
+{"dg-publish":true,"permalink":"/personal/travel/italia/italia-2003/","tags":["Paula","JOURNEY","Trips"],"noteIcon":"","created":"2026-07-10T11:13:42.365-04:00","updated":"2024-08-09T10:48:29.863-04:00","dg-note-properties":{"date_created":"2024-08-04 12:51:00 pm","date_modified":"2024-08-04 12:51:29 pm","tags":["Paula","JOURNEY","Trips"],"date":"2003-05-31"}}
 ---
 
 5/31/2003 - DC--> Roma

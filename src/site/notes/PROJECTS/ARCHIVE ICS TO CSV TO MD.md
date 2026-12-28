@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/projects/archive-ics-to-csv-to-md/","tags":["Portfolio","code","Projects","Python"],"noteIcon":"","created":"2024-01-08T17:31:00","updated":"2024-03-23T09:40:00"}
+{"dg-publish":true,"permalink":"/projects/archive-ics-to-csv-to-md/","tags":["Portfolio","code","Projects","Python"],"noteIcon":"","created":"2026-07-10T11:22:25.771-04:00","updated":"2024-08-18T18:21:36.999-04:00","dg-note-properties":{"tags":["Portfolio","code","Projects","Python"],"date_created":"2024-01-08T17:31:00","date_modified":"2024-03-23T09:40:00","date_completed":"2023-12-29T14:47:00"}}
 ---
 
 [[DO LIST/Archived calendars to obsidian\|Archived calendars to obsidian]]

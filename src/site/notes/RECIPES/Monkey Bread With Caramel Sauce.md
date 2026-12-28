@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/recipes/monkey-bread-with-caramel-sauce/","tags":["Recipes"],"noteIcon":"","created":"2024-02-28T17:38:00","updated":"2024-02-28 17:39"}
+{"dg-publish":true,"permalink":"/recipes/monkey-bread-with-caramel-sauce/","tags":["Recipes"],"noteIcon":"","created":"2026-07-10T11:13:07.907-04:00","updated":"2024-10-28T18:01:07.214-04:00","dg-note-properties":{"tags":["Recipes"],"date_created":"2024-02-28T17:38:00","date_modified":"2024-02-28 17:39"}}
 ---
 
 

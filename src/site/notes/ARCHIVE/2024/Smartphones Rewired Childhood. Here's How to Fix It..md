@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/archive/2024/smartphones-rewired-childhood-here-s-how-to-fix-it/","tags":["podcast"],"noteIcon":"","created":"2024-05-13T08:36:00","updated":"2024-05-13 8:36:56 pm"}
+{"dg-publish":true,"permalink":"/archive/2024/smartphones-rewired-childhood-here-s-how-to-fix-it/","tags":["podcast"],"noteIcon":"","created":"2026-07-10T11:13:28.257-04:00","updated":"2024-07-21T15:17:32.120-04:00","dg-note-properties":{"tags":["podcast"],"date_created":"2024-05-13T08:36:00","date_modified":"2024-05-13 8:36:56 pm","date_completed":"2024-03-26T21:34:00","archive":"2024","Rating":5,"Transcript":"Y"}}
 ---
 
 Honestly with Bari Weiss: Jonathan Haidt: Smartphones Rewired Childhood. Here's How to Fix It.

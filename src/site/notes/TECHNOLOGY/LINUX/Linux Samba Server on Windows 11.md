@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/technology/linux/linux-samba-server-on-windows-11/","tags":["linux"],"noteIcon":"","created":"2024-03-21T20:17:00","updated":"2024-03-21 20:17"}
+{"dg-publish":true,"permalink":"/technology/linux/linux-samba-server-on-windows-11/","tags":["linux"],"noteIcon":"","created":"2026-07-10T11:12:57.689-04:00","updated":"2026-03-19T19:37:22.359-04:00","dg-note-properties":{"tags":["linux"],"date_created":"2024-03-21T20:17:00","date_modified":"2024-03-21 20:17","date_completed":"2024-03-22T06:41:00"}}
 ---
 
 [[TECHNOLOGY/LINUX/Share external drive with Samba on Raspberry Pi\|Share external drive with Samba on Raspberry Pi]]

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/archive/2024/30-useful-concepts-spring-2024/","tags":["article"],"noteIcon":"","created":"2024-05-06T07:13:00","updated":"2024-05-06T07:14:52"}
+{"dg-publish":true,"permalink":"/archive/2024/30-useful-concepts-spring-2024/","tags":["article"],"noteIcon":"","created":"2026-07-10T11:13:24.425-04:00","updated":"2024-07-25T09:35:15.209-04:00","dg-note-properties":{"tags":["article"],"date_created":"2024-05-06T07:13:00","date_modified":"2024-05-06T07:14:52","archive":"2024"}}
 ---
 
 # [30 Useful Concepts (Spring 2024)](https://open.substack.com/pub/gurwinder/p/30-useful-concepts-spring-2024?utm_source=share&utm_medium=android&r=9yuk2)

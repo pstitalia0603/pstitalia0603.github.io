@@ -1,10 +1,10 @@
 ---
-{"dg-publish":true,"permalink":"/learning/courses/progress-of-cs-50-sql/","tags":["Courses"],"noteIcon":"","created":"2024-02-19T08:21:00","updated":"2024-04-03T07:57:00"}
+{"dg-publish":true,"permalink":"/learning/courses/progress-of-cs-50-sql/","tags":["Courses"],"noteIcon":"","created":"2026-07-10T11:21:04.996-04:00","updated":"2024-07-21T15:17:32.156-04:00","dg-note-properties":{"tags":["Courses"],"date_created":"2024-02-19T08:21:00","date_modified":"2024-04-03T07:57:00"}}
 ---
 
 
 
-<span><span><img alt="progress" src="https://progress-bar.dev/51/" referrerpolicy="no-referrer"></span></span>
+<span><span><img src="https://progress-bar.dev/51/" alt="progress" referrerpolicy="no-referrer"></span></span>
 
 [CS50 SQL](https://cs50.harvard.edu/sql/2023/project/)
 

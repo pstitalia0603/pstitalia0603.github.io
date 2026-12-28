@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/data/date-table-and-fiscal-year-column/","tags":["Power_bi","Power_query","m-code","dax","Data"],"noteIcon":"","created":"2023-12-03T10:12:00","updated":"2024-03-01 19:45"}
+{"dg-publish":true,"permalink":"/data/date-table-and-fiscal-year-column/","tags":["Power_bi","Power_query","m-code","dax","Data"],"noteIcon":"","created":"2026-07-10T11:12:57.933-04:00","updated":"2024-09-25T14:04:25.541-04:00","dg-note-properties":{"date_created":"2023-12-03T10:12:00","date_modified":"2024-03-01 19:45","tags":["Power_bi","Power_query","m-code","dax","Data"]}}
 ---
 
 [[DATA/BI and PQ DATA TIPS AND TRICKS\|BI and PQ DATA TIPS AND TRICKS]]

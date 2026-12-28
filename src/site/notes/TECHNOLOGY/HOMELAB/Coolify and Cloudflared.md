@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/technology/homelab/coolify-and-cloudflared/","tags":["linux"],"noteIcon":"","created":"2024-06-02 7:18:44 pm","updated":"2024-06-02 7:18:55 pm"}
+{"dg-publish":true,"permalink":"/technology/homelab/coolify-and-cloudflared/","tags":["linux"],"noteIcon":"","created":"2026-07-10T11:13:00.355-04:00","updated":"2025-05-25T21:25:10.015-04:00","dg-note-properties":{"tags":["linux"],"date_created":"2024-06-02 7:18:44 pm","date_modified":"2024-06-02 7:18:55 pm","github":"false"}}
 ---
 
 

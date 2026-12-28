@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/personal/travel/italia/italia-2023-itinerary/","tags":["Italia","Trips"],"noteIcon":"","created":"2024-02-18 4:31:34 pm","updated":"2024-04-13 12:44:16 pm"}
+{"dg-publish":true,"permalink":"/personal/travel/italia/italia-2023-itinerary/","tags":["Italia","Trips"],"noteIcon":"","created":"2026-07-10T11:18:14.156-04:00","updated":"2024-08-09T10:49:31.192-04:00","dg-note-properties":{"date_created":"2024-02-18 4:31:34 pm","date_modified":"2024-04-13 12:44:16 pm","tags":["Italia","Trips"],"date_completed":"2024-01-14T11:55:00","locations":null}}
 ---
 
 

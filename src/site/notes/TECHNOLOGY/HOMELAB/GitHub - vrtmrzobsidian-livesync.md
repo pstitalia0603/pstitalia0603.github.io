@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/technology/homelab/git-hub-vrtmrzobsidian-livesync/","tags":["Obsidian","homelab"],"noteIcon":"","created":"2024-12-21 12:57:00 pm","updated":"2024-12-21 12:57:04 pm"}
+{"dg-publish":true,"permalink":"/technology/homelab/git-hub-vrtmrzobsidian-livesync/","tags":["Obsidian","homelab"],"noteIcon":"","created":"2026-07-10T11:12:57.044-04:00","updated":"2024-12-23T19:12:21.878-05:00","dg-note-properties":{"tags":["Obsidian","homelab"],"date_created":"2024-12-21 12:57:00 pm","date_modified":"2024-12-21 12:57:04 pm"}}
 ---
 
 instructions: https://jegtnes.com/blog/self-hosting-obsidian-sync-for-ios-android-mac-and-windows-with-couchdb/

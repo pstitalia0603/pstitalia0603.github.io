@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/archive/2024/paying-for-software-is-stupid-10-free-and-open-source-saa-s-replacements/","tags":["development","FOSS"],"noteIcon":"","created":"2024-08-29 2:56:37 pm","updated":"2024-08-29 2:56:44 pm"}
+{"dg-publish":true,"permalink":"/archive/2024/paying-for-software-is-stupid-10-free-and-open-source-saa-s-replacements/","tags":["development","FOSS"],"noteIcon":"","created":"2026-07-10T11:14:37.568-04:00","updated":"2024-08-29T14:58:09.777-04:00","dg-note-properties":{"tags":["development","FOSS"],"date_created":"2024-08-29 2:56:37 pm","date_modified":"2024-08-29 2:56:44 pm","archive":"2024"}}
 ---
 
 [[ReadItLater\|ReadItLater]] [[Youtube\|Youtube]]

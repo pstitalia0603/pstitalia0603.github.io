@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/track/current-projects/","tags":["Work","Projects","tracking"],"noteIcon":"","created":"2024-04-25T12:25:27","updated":"2024-04-25T12:25:39"}
+{"dg-publish":true,"permalink":"/track/current-projects/","tags":["Work","Projects","tracking"],"noteIcon":"","created":"2026-07-10T11:15:26.001-04:00","updated":"2024-07-21T15:17:36.136-04:00","dg-note-properties":{"tags":["Work","Projects","tracking"],"date_created":"2024-04-25T12:25:27","date_modified":"2024-04-25T12:25:39","publish":"true"}}
 ---
 
 [[OBSIDIAN/Home\|Home]]

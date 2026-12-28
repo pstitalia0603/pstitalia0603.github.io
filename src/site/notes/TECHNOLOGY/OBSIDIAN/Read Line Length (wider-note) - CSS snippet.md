@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/technology/obsidian/read-line-length-wider-note-css-snippet/","tags":["code","wider-note","Obsidian","Reference"],"noteIcon":"","created":"2024-05-27 4:26:35 pm","updated":"2024-05-27 4:26:54 pm"}
+{"dg-publish":true,"permalink":"/technology/obsidian/read-line-length-wider-note-css-snippet/","tags":["code","wider-note","Obsidian","Reference"],"noteIcon":"","created":"2026-07-10T11:12:58.395-04:00","updated":"2024-07-21T15:17:36.132-04:00","dg-note-properties":{"tags":["code","wider-note","Obsidian","Reference"],"date_created":"2024-05-27 4:26:35 pm","date_modified":"2024-05-27 4:26:54 pm","cssclasses":["wider-note"],"date_completed":"2024-05-27T17:05:00"}}
 ---
 
 Description: allow individual note bypassing of limiting line length set in Settings-->Editor-->Readable Line Length

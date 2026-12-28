@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/recipes/cinnamon-muffin/","tags":["Recipes","Ella"],"noteIcon":"","created":"2024-04-03T08:43:00","updated":"2024-04-13 10:48:31 am"}
+{"dg-publish":true,"permalink":"/recipes/cinnamon-muffin/","tags":["Recipes","Ella"],"noteIcon":"","created":"2026-07-10T11:13:19.357-04:00","updated":"2024-07-21T15:17:36.108-04:00","dg-note-properties":{"date_created":"2024-04-03T08:43:00","date_modified":"2024-04-13 10:48:31 am","tags":["Recipes","Ella"]}}
 ---
 
 # [Easy Muffin Recipe for Kids – Mini Cinnamon Muffin | Kidstir](https://kidstir.com/kids-recipes/churro-muffins/)

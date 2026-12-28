@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/projects/obsidian-quicknotes-android-with-tasker/","tags":["Obsidian","code","Projects"],"noteIcon":"","created":"2024-03-02 9:29:28 am","updated":"2024-04-13 12:42:15 pm"}
+{"dg-publish":true,"permalink":"/projects/obsidian-quicknotes-android-with-tasker/","tags":["Obsidian","code","Projects"],"noteIcon":"","created":"2026-07-10T11:20:13.189-04:00","updated":"2024-07-21T15:17:36.104-04:00","dg-note-properties":{"tags":["Obsidian","code","Projects"],"date_created":"2024-03-02 9:29:28 am","date_modified":"2024-04-13 12:42:15 pm","date_completed":"2024-02-12T19:54:00","archive":null}}
 ---
 
 # [GitHub - Guy-92/QuickNote: A way to take Quick Notes in Obsidian on Android](https://github.com/Guy-92/QuickNote)

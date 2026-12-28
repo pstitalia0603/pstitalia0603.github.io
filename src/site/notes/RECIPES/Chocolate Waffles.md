@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/recipes/chocolate-waffles/","tags":["Recipes","inbox"],"noteIcon":"","created":"2024-04-04T08:43:00","updated":"2024-04-13 10:47:47 am"}
+{"dg-publish":true,"permalink":"/recipes/chocolate-waffles/","tags":["Recipes","inbox"],"noteIcon":"","created":"2026-07-10T11:21:05.274-04:00","updated":"2025-11-20T16:14:10.557-05:00","dg-note-properties":{"date_created":"2024-04-04T08:43:00","date_modified":"2024-04-13 10:47:47 am","tags":["Recipes","inbox"],"date_completed":"2024-02-11T14:56:00"}}
 ---
 
 - [x] Waffles 🛫 2024-08-29 ✅ 2024-08-29

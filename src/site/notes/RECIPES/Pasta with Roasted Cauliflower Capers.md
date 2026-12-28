@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/recipes/pasta-with-roasted-cauliflower-capers/","tags":["Recipes"],"noteIcon":"","created":"2024-03-02T08:53:00","updated":"2024-03-02 08:53"}
+{"dg-publish":true,"permalink":"/recipes/pasta-with-roasted-cauliflower-capers/","tags":["Recipes"],"noteIcon":"","created":"2026-07-10T11:18:30.874-04:00","updated":"2024-07-21T15:17:36.108-04:00","dg-note-properties":{"tags":["Recipes"],"date_created":"2024-03-02T08:53:00","date_modified":"2024-03-02 08:53"}}
 ---
 
 # [Pasta with Roasted Cauliflower and Crispy Capers Recipe](https://www.foodandwine.com/recipes/pasta-roasted-cauliflower-and-crispy-capers)

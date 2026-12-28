@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/archive/2024/1992-the-year-politics-broke/","tags":["podcast"],"noteIcon":"","created":"2024-09-11 9:25:00 pm","updated":"2024-09-11 9:25:50 pm"}
+{"dg-publish":true,"permalink":"/archive/2024/1992-the-year-politics-broke/","tags":["podcast"],"noteIcon":"","created":"2026-07-10T11:15:15.517-04:00","updated":"2024-09-11T21:26:11.832-04:00","dg-note-properties":{"tags":["podcast"],"date_created":"2024-09-11 9:25:00 pm","date_modified":"2024-09-11 9:25:50 pm","archive":"2024"}}
 ---
 
 

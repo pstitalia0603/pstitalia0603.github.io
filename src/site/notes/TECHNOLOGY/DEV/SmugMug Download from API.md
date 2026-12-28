@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/technology/dev/smug-mug-download-from-api/","tags":["technology","smugmug","Python"],"noteIcon":"","created":"2025-07-31 2:07:01 pm","updated":"2025-07-31 2:07:18 pm"}
+{"dg-publish":true,"permalink":"/technology/dev/smug-mug-download-from-api/","tags":["technology","smugmug","Python"],"noteIcon":"","created":"2026-07-10T11:12:54.788-04:00","updated":"2026-12-23T10:20:26.536-05:00","dg-note-properties":{"tags":["technology","smugmug","Python"],"date_created":"2025-07-31 2:07:01 pm","date_modified":"2025-07-31 2:07:18 pm"}}
 ---
 
 https://github.com/pstitalia0603/DOWNLOAD_SMUGMUG/blob/main/download_smugmug_photos_GH.py

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/recipes/oatmeal-cups-recipe/","tags":["Recipes"],"noteIcon":"","created":"2024-03-10T19:25:00","updated":"2024-03-10 19:26"}
+{"dg-publish":true,"permalink":"/recipes/oatmeal-cups-recipe/","tags":["Recipes"],"noteIcon":"","created":"2026-07-10T11:17:01.625-04:00","updated":"2024-08-02T15:56:44.374-04:00","dg-note-properties":{"tags":["Recipes"],"date_created":"2024-03-10T19:25:00","date_modified":"2024-03-10 19:26"}}
 ---
 
 

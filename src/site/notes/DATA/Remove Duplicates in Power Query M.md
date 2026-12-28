@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/data/remove-duplicates-in-power-query-m/","tags":["Power_query","Data"],"noteIcon":"","created":"2023-12-04 16:08","updated":"2024-03-01 19:43"}
+{"dg-publish":true,"permalink":"/data/remove-duplicates-in-power-query-m/","tags":["Power_query","Data"],"noteIcon":"","created":"2026-07-10T11:12:52.003-04:00","updated":"2024-07-21T15:17:32.132-04:00","dg-note-properties":{"date_created":"2023-12-04 16:08","date_modified":"2024-03-01 19:43","tags":["Power_query","Data"]}}
 ---
 
 

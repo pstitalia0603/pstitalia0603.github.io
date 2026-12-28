@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/technology/homelab/homelab-projects/","tags":["homelab","Projects"],"noteIcon":"","created":"2024-12-24 9:38:44 am","updated":"2024-12-24 9:38:53 am"}
+{"dg-publish":true,"permalink":"/technology/homelab/homelab-projects/","tags":["homelab","Projects"],"noteIcon":"","created":"2026-08-11T20:42:49.225-04:00","updated":"2026-08-11T19:51:15.429-04:00","dg-note-properties":{"tags":["homelab","Projects"],"date_created":"2024-12-24 9:38:44 am","date_modified":"2024-12-24 9:38:53 am"}}
 ---
 
 - [ ] [[TECHNOLOGY/HOMELAB/Homelab Projects\|Homelab Projects]] 

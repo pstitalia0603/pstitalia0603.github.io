@@ -1,8 +1,8 @@
 ---
-{"dg-publish":true,"permalink":"/leave-calendar/leave-calendar-documentation-old/","tags":["Projects"],"noteIcon":"","created":"2025-01-04 4:29:00 pm","updated":"2025-01-04 4:32:54 pm"}
+{"dg-publish":true,"permalink":"/leave-calendar/leave-calendar-documentation-old/","tags":["Projects"],"noteIcon":"","created":"2026-07-10T11:14:31.945-04:00","updated":"2026-08-19T16:06:22.399-04:00","dg-note-properties":{"tags":["Projects"],"date_created":"2025-01-04 4:29:00 pm","date_modified":"2025-01-04 4:32:54 pm"}}
 ---
 
-[[LEAVE_CALENDAR/Leave Details\|LEAVE DETAILS]]
+[[LEAVE_CALENDAR/LEAVE DETAILS\|LEAVE DETAILS]]
 
 [[LEAVE_CALENDAR/LEAVE LIST\|LEAVE LIST]]
 

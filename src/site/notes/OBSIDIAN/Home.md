@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/obsidian/home/","tags":["Portfolio","resume","gardenEntry"],"noteIcon":"","created":"2024-02-17T15:34:00","updated":"2024-04-11T15:34:00"}
+{"dg-publish":true,"permalink":"/obsidian/home/","tags":["Portfolio","resume","gardenEntry"],"noteIcon":"","created":"2026-07-10T11:17:30.299-04:00","updated":"2025-02-12T19:53:20.983-05:00","dg-note-properties":{"date_created":"2024-02-17T15:34:00","date_modified":"2024-04-11T15:34:00","tags":["Portfolio","resume","gardenEntry"],"publish":"true"}}
 ---
 
 

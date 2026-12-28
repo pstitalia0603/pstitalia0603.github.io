@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/obsidian/stuff-i-use/","tags":["Work","Projects","tracking"],"noteIcon":"","created":"2024-04-25T12:25:27","updated":"2024-04-25T12:25:39"}
+{"dg-publish":true,"permalink":"/obsidian/stuff-i-use/","tags":["Work","Projects","tracking"],"noteIcon":"","created":"2026-07-10T11:15:02.868-04:00","updated":"2025-02-12T12:16:54.802-05:00","dg-note-properties":{"tags":["Work","Projects","tracking"],"date_created":"2024-04-25T12:25:27","date_modified":"2024-04-25T12:25:39","publish":"true"}}
 ---
 
 

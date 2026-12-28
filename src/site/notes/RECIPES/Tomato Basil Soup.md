@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/recipes/tomato-basil-soup/","tags":["Recipes"],"noteIcon":"","created":"2024-04-04T08:43:00","updated":"2024-04-13 10:49:32 am"}
+{"dg-publish":true,"permalink":"/recipes/tomato-basil-soup/","tags":["Recipes"],"noteIcon":"","created":"2026-07-10T11:14:29.528-04:00","updated":"2024-07-21T15:17:36.112-04:00","dg-note-properties":{"date_created":"2024-04-04T08:43:00","date_modified":"2024-04-13 10:49:32 am","tags":["Recipes"],"date_completed":"2024-02-04T11:21:00"}}
 ---
 
 2024-01-28 11-59-14 -

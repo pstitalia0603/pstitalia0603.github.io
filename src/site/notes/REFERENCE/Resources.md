@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/reference/resources/","tags":["web_design","code","Work"],"noteIcon":"","created":"2024-04-21T11:13:44","updated":"2024-04-21 11:14:00 am"}
+{"dg-publish":true,"permalink":"/reference/resources/","tags":["web_design","code","Work"],"noteIcon":"","created":"2026-07-10T11:18:07.566-04:00","updated":"2025-01-03T21:50:53.988-05:00","dg-note-properties":{"tags":["web_design","code","Work"],"date_created":"2024-04-21T11:13:44","date_modified":"2024-04-21 11:14:00 am"}}
 ---
 
 [[TRACK/CURRENT PROJECTS\|CURRENT PROJECTS]]

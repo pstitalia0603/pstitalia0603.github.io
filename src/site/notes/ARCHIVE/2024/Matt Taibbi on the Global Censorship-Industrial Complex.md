@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/archive/2024/matt-taibbi-on-the-global-censorship-industrial-complex/","tags":["podcast"],"noteIcon":"","created":"2024-09-11 9:27:45 pm","updated":"2024-09-11 9:28:07 pm"}
+{"dg-publish":true,"permalink":"/archive/2024/matt-taibbi-on-the-global-censorship-industrial-complex/","tags":["podcast"],"noteIcon":"","created":"2026-07-10T11:23:06.143-04:00","updated":"2024-09-11T21:28:30.588-04:00","dg-note-properties":{"tags":["podcast"],"date_created":"2024-09-11 9:27:45 pm","date_modified":"2024-09-11 9:28:07 pm","archive":"2024"}}
 ---
 
 

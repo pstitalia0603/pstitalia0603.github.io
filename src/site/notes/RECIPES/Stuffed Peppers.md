@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/recipes/stuffed-peppers/","tags":["Recipes"],"noteIcon":"","created":"2024-02-04T08:54:00","updated":"2024-02-25 15:58"}
+{"dg-publish":true,"permalink":"/recipes/stuffed-peppers/","tags":["Recipes"],"noteIcon":"","created":"2026-07-10T11:22:05.333-04:00","updated":"2024-07-21T15:17:36.108-04:00","dg-note-properties":{"tags":["Recipes"],"date_created":"2024-02-04T08:54:00","date_modified":"2024-02-25 15:58"}}
 ---
 
 - [x] stuffed peppers 🛫 2024-04-19 ✅ 2024-04-19

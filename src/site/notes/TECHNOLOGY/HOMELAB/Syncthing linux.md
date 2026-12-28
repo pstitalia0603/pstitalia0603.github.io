@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/technology/homelab/syncthing-linux/","tags":["linux","syncthing"],"noteIcon":"","created":"2024-04-04 13:55","updated":"2024-04-04 13:56"}
+{"dg-publish":true,"permalink":"/technology/homelab/syncthing-linux/","tags":["linux","syncthing"],"noteIcon":"","created":"2026-07-10T11:12:51.250-04:00","updated":"2024-12-20T13:51:25.363-05:00","dg-note-properties":{"tags":["linux","syncthing"],"date_created":"2024-04-04 13:55","date_modified":"2024-04-04 13:56"}}
 ---
 
 [[TECHNOLOGY/HOMELAB/Syncthing on Raspberry Pi\|Syncthing on Raspberry Pi]]

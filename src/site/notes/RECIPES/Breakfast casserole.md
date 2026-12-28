@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/recipes/breakfast-casserole/","tags":["Recipes"],"noteIcon":"","created":"2024-04-05T08:43:00","updated":"2024-04-13 10:48:05 am"}
+{"dg-publish":true,"permalink":"/recipes/breakfast-casserole/","tags":["Recipes"],"noteIcon":"","created":"2026-07-10T11:13:07.909-04:00","updated":"2024-07-21T15:17:36.104-04:00","dg-note-properties":{"date_created":"2024-04-05T08:43:00","date_modified":"2024-04-13 10:48:05 am","tags":["Recipes"],"date_completed":"2024-02-04T11:21:00"}}
 ---
 
 

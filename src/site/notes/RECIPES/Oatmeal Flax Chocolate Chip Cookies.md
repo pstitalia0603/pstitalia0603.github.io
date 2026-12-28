@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/recipes/oatmeal-flax-chocolate-chip-cookies/","tags":["Recipes"],"noteIcon":"","created":"2024-03-10T19:07:00","updated":"2024-03-10 19:07"}
+{"dg-publish":true,"permalink":"/recipes/oatmeal-flax-chocolate-chip-cookies/","tags":["Recipes"],"noteIcon":"","created":"2026-07-10T11:21:58.206-04:00","updated":"2024-07-21T15:17:36.108-04:00","dg-note-properties":{"tags":["Recipes"],"date_created":"2024-03-10T19:07:00","date_modified":"2024-03-10 19:07"}}
 ---
 
 
